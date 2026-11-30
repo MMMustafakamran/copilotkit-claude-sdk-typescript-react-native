@@ -1,6 +1,6 @@
 # Claude Agent SDK (TypeScript) + React Native: CopilotKit docs QA harness
 
-QA harness for https://docs.copilotkit.ai/react-native/claude-sdk-typescript. Every reachable doc page is a screen in a real React Native app (Android), with the doc's snippets pasted **verbatim**; every page that works as documented gets a clip of a reader following it. Defects are listed in [FINDINGS.md](FINDINGS.md). The only allowed edits are marked `CHANGED:` or `ADDED:` (older lines: `HARNESS`).
+QA harness for https://docs.copilotkit.ai/react-native/claude-sdk-typescript. Every reachable doc page is a screen in a real React Native app (Android), with the doc's snippets pasted **verbatim**; every page that works as documented gets a clip of a reader following it. Defects are listed in [FINDINGS.md](FINDINGS.md). The only allowed edits are marked `CHANGED:` or `ADDED:` (`HARNESS` means the same as `CHANGED:`).
 
 ## Layout
 
@@ -11,7 +11,8 @@ MyCopilotApp/   the app from the quickstart's `npx @react-native-community/cli i
   pages/<id>/                 one folder per doc page (its App.tsx and src/ files)
   runtime/pages-server.ts     page runtimes (8352): each guide page's Claude agent (HttpAgent) as `default`
 agent/          Claude Agent SDK (TypeScript) agents from the guide pages (src/pages/<id>.ts), served by
-                src/rn-server.ts (8353); src/agent-server.ts is the web TypeScript quickstart's agent, verbatim
+                src/rn-server.ts (8353); src/agent-server.ts is the web TypeScript quickstart's agent
+                (verbatim except its `CHANGED:` model line; not started: no React Native page uses it)
 autorecorder/   clip recorder: doc + code in Chromium, demo on the emulator (actions/android.actions.ts)
 tools/          probe-android.mts + probe-prompts.json (Android probe), build-apk.sh, ci/*.sh
 doc-snapshot/   docs snapshot used by the drift check

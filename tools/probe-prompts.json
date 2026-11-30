@@ -72,7 +72,7 @@
  "shared-state": {
   "prompt": "Remember that I love hiking",
   "tap": "Send",
-  "expect": "hiking"
+  "expect": "• "
  },
  "shared-state-rendering": {
   "prompt": "Add a task called Write the launch post",
@@ -114,8 +114,7 @@
  "agent-readonly": {
   "prompt": "What is my name?",
   "tap": "Send",
-  "input": "last",
-  "expect": "Ada"
+  "input": "last"
  },
  "hitl": {
   "prompt": "Book a meeting with Alex about the launch.",

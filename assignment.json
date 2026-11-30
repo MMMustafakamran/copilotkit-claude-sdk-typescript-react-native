@@ -262,11 +262,14 @@
    "child": false,
    "docPath": "human-in-the-loop",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
+    10,
     23
    ],
-   "notes": [],
+   "notes": [
+    "Issue: the meeting card shows, but tapping a slot never completes (no confirmation)."
+   ],
    "links": [],
    "probed": false
   },

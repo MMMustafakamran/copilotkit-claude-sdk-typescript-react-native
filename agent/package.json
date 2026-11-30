@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "tsx src/agent-server.ts"
+    "start": "tsx src/rn-server.ts"
   },
   "dependencies": {
     "@ag-ui/claude-agent-sdk": "^0.0.9",

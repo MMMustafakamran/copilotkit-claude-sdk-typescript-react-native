@@ -11,7 +11,7 @@ Stack: `@copilotkit/react-native` 1.90.2 (declared ^1.90.2), `@copilotkit/runtim
 **#1 The quickstart never connects a Claude Agent SDK agent.** The page sits under Claude Agent SDK (TypeScript), but its only runtime registers CopilotKit's built-in agent on OpenAI; there is no install of `@ag-ui/claude-agent-sdk`, no agent server and no runtime registration.
 - **Doc:** `import { BuiltInAgent, CopilotRuntime } from "@copilotkit/runtime/v2";` and `default: new BuiltInAgent({` in `server.ts`; the run step is `export OPENAI_API_KEY=sk-...`.
 - **Result:** following the page gives a chat on the built-in agent, never on Claude. To use Claude a reader has to find the agent server elsewhere (`ClaudeAgentAdapter` on express, from the web TypeScript quickstart) and wire it into the runtime with `HttpAgent` from `@ag-ui/client`, a package no install step names.
-- **Confirmed by harness:** every guide page runs on `HttpAgent` in an `ADDED:` runtime (`MyCopilotApp/runtime/pages-server.ts`) pointing at `agent/src/rn-server.ts`; the web TypeScript quickstart's `agent-server.ts` is kept verbatim in `agent/src/`.
+- **Confirmed by harness:** every guide page runs on `HttpAgent` in an `ADDED:` runtime (`MyCopilotApp/runtime/pages-server.ts`) pointing at `agent/src/rn-server.ts`; the web TypeScript quickstart's `agent-server.ts` is kept in `agent/src/` (verbatim except the model).
 
 **Minor notes**
 - #21 The web TypeScript quickstart's install line (the only place the Claude agent packages are installed) fails: `npm install @anthropic-ai/claude-agent-sdk@^0.2.58 ... @ag-ui/claude-agent-sdk` → `ERESOLVE` (`@ag-ui/claude-agent-sdk` 0.0.9 peers `@anthropic-ai/claude-agent-sdk` 0.3.306 exactly). The harness installs 0.3.306.
@@ -60,6 +60,12 @@ Stack: `@copilotkit/react-native` 1.90.2 (declared ^1.90.2), `@copilotkit/runtim
 - **Confirmed by harness:** with the handler, route and `write_document` executor written by hand (`agent/src/pages/state-streaming.ts`) the document can stream.
 
 ### [HITL Overview](https://docs.copilotkit.ai/react-native/claude-sdk-typescript/human-in-the-loop)
+
+**Dev blockers**
+
+**#10 Tapping a time slot never completes the meeting.** The page's `useMeetingApproval` card should send the picked slot back and the agent should confirm it.
+- **Doc:** "Ask the agent to book a meeting with Alex about the launch. The card appears in the chat. Tap a slot, and the agent confirms the time you picked."
+- **Result:** the card "Pick a time for ..." with "Tue 9 AM" / "Wed 2 PM" / "None of these work" appears, but tapping a slot sends nothing back to the agent: no `Done:` line and no confirmation. The cause is in the page's React Native sample, not the agent (approximate status, to be confirmed by probe).
 
 **Minor notes**
 - #23 The "Model approvals as async frontend tools" step shows a web snippet (`page.tsx - useHumanInTheLoop`, `agentId: "hitl-in-chat"`, `name: "book_call"`, `<TimePickerCard>` never shown) next to the React Native `schedule_meeting` hook; the harness runs the React Native hook.

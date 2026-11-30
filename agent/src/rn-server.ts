@@ -2,13 +2,11 @@
 // (express, dotenv, GET /health, port from AGENT_PORT). No React Native page shows a Claude Agent SDK server;
 // each page's agent code lives in src/pages/<id>.ts, one POST route per page (rn-chat.ts, rn-genui.ts,
 // rn-state.ts). The page runtimes (MyCopilotApp/runtime/pages-server.ts) reach it with HttpAgent.
+import "dotenv/config"; // first, so agent/.env (CLAUDE_MODEL) is read before the page modules build their agents
 import express from "express";
-import dotenv from "dotenv";
 import { mountChat } from "./rn-chat.js";
 import { mountGenui } from "./rn-genui.js";
 import { mountState } from "./rn-state.js";
-
-dotenv.config();
 
 const app = express();
 app.use(express.json({ limit: "10mb" }));
