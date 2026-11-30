@@ -98,7 +98,7 @@ jobs:
         if: ${{ !inputs.use_lockfile }}
         env:
           UV_PYTHON_DOWNLOADS: never
-        run: node .qa/tools/versions.mjs --npm=MyCopilotApp --uv=backend --out=plan-out || echo "::warning::versions step crashed; shards install the committed lockfiles"
+        run: node .qa/tools/versions.mjs --npm=MyCopilotApp,agent --uv= --out=plan-out || echo "::warning::versions step crashed; shards install the committed lockfiles"
       - name: Restore page durations from earlier runs (shard balancing)
         uses: actions/cache/restore@v4
         with:
@@ -404,10 +404,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - name: Sync backend (uv, runner Python 3.13; the doc gives no Python version)
-        env:
-          UV_PYTHON_DOWNLOADS: never
-        run: cd backend && uv sync --python "$(command -v python3.13 || command -v python3)"
 
       - name: Cache node_modules + Playwright browser
         id: nm-cache
@@ -415,6 +411,7 @@ jobs:
         with:
           path: |
             MyCopilotApp/node_modules
+            agent/node_modules
             autorecorder/node_modules
             ~/.cache/ms-playwright
           # Stable key on the COMMITTED lockfiles (the resolved one changes daily, so the old key never hit).
@@ -424,7 +421,7 @@ jobs:
         timeout-minutes: 25
         run: |
           set -euo pipefail
-          for d in MyCopilotApp autorecorder; do
+          for d in MyCopilotApp agent autorecorder; do
             # npm install on top of the cached tree applies today's lockfile (same versions as npm ci, faster).
             npm install --prefix "$d" --no-audit --no-fund
           done
@@ -447,7 +444,7 @@ jobs:
           mkdir -p logs
           # NO_EMU skips every adb/emulator call (its ANDROID_HOME default is Windows-only).
           NO_EMU=1 nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8350/status 8351/api/copilotkit/info 8352/ 8353/docs; do
+          for hp in 8350/status 8351/api/copilotkit/info 8352/ 8353/health; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             for i in $(seq 1 60); do

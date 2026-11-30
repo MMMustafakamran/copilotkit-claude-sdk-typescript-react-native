@@ -9,7 +9,8 @@ MyCopilotApp/   the app from the quickstart's `npx @react-native-community/cli i
   index.js, server.ts         the quickstart, verbatim (server.ts = the quickstart's Copilot Runtime, 8351)
   App.tsx, pages/index.ts     harness router: copilotqa://page/<id> opens pages/<id>/App.tsx
   pages/<id>/                 one folder per doc page (its App.tsx and src/ files)
-  runtime/pages-server.ts     page runtimes (8352): each guide page's Claude agent (HttpAgent) as `default`
+  runtime/pages-server.ts     page runtimes (8352): each guide page's Claude agent (HttpAgent) as `default`;
+                              pages with no agent of their own (chat pages) use the quickstart's 8351
 agent/          Claude Agent SDK (TypeScript) agents from the guide pages (src/pages/<id>.ts), served by
                 src/rn-server.ts (8353); src/agent-server.ts is the web TypeScript quickstart's agent
                 (verbatim except its `CHANGED:` model line; not started: no React Native page uses it)

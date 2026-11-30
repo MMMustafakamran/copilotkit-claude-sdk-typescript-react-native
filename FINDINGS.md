@@ -11,7 +11,7 @@ Stack: `@copilotkit/react-native` 1.90.2 (declared ^1.90.2), `@copilotkit/runtim
 **#1 The quickstart never connects a Claude Agent SDK agent.** The page sits under Claude Agent SDK (TypeScript), but its only runtime registers CopilotKit's built-in agent on OpenAI; there is no install of `@ag-ui/claude-agent-sdk`, no agent server and no runtime registration.
 - **Doc:** `import { BuiltInAgent, CopilotRuntime } from "@copilotkit/runtime/v2";` and `default: new BuiltInAgent({` in `server.ts`; the run step is `export OPENAI_API_KEY=sk-...`.
 - **Result:** following the page gives a chat on the built-in agent, never on Claude. To use Claude a reader has to find the agent server elsewhere (`ClaudeAgentAdapter` on express, from the web TypeScript quickstart) and wire it into the runtime with `HttpAgent` from `@ag-ui/client`, a package no install step names.
-- **Confirmed by harness:** every guide page runs on `HttpAgent` in an `ADDED:` runtime (`MyCopilotApp/runtime/pages-server.ts`) pointing at `agent/src/rn-server.ts`; the web TypeScript quickstart's `agent-server.ts` is kept in `agent/src/` (verbatim except the model).
+- **Confirmed by harness:** every guide page with agent code runs on `HttpAgent` in an `ADDED:` runtime (`MyCopilotApp/runtime/pages-server.ts`) pointing at `agent/src/rn-server.ts`; the web TypeScript quickstart's `agent-server.ts` is kept in `agent/src/` (verbatim except the model).
 
 **Minor notes**
 - #21 The web TypeScript quickstart's install line (the only place the Claude agent packages are installed) fails: `npm install @anthropic-ai/claude-agent-sdk@^0.2.58 ... @ag-ui/claude-agent-sdk` → `ERESOLVE` (`@ag-ui/claude-agent-sdk` 0.0.9 peers `@anthropic-ai/claude-agent-sdk` 0.3.306 exactly). The harness installs 0.3.306.
@@ -83,7 +83,7 @@ Stack: `@copilotkit/react-native` 1.90.2 (declared ^1.90.2), `@copilotkit/runtim
 ### [Governed Action Approval UI](https://docs.copilotkit.ai/react-native/claude-sdk-typescript/human-in-the-loop/governed-actions)
 
 **Minor notes**
-- #12 The interrupt path's only agent is LangGraph Python (`from langgraph.types import interrupt`); the page is run with its `useHumanInTheLoop` path on the quickstart's Claude agent.
+- #12 The interrupt path's only agent is LangGraph Python (`from langgraph.types import interrupt`); the page is run with its `useHumanInTheLoop` path on the quickstart's runtime.
 
 ### [Sub-agents](https://docs.copilotkit.ai/react-native/claude-sdk-typescript/multi-agent/subagents)
 

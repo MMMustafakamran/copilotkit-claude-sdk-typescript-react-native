@@ -2,6 +2,7 @@
 // serves a Claude Agent SDK agent: the quickstart's server.ts registers a BuiltInAgent only. This is that
 // server.ts runtime with its BuiltInAgent swapped for the page's Claude agent (HttpAgent pointing at the
 // agent server, agent/src/rn-server.ts on 8353; the wiring is the Backend section's "Connect AG-UI agents").
+// Pages that show no agent of their own (the chat pages) use the quickstart's runtime (8351) instead.
 // One runtime per page, mounted at /api/<page-id>/copilotkit, with the page's agent under the id the
 // page's chat and hooks use (`default`; `researcher` on State Rendering, whose chat uses agentName="researcher").
 // Built like server.ts (createCopilotNodeListener, cors: true).
@@ -12,10 +13,6 @@ import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 
 const AGENT_SERVER = process.env.AGENT_SERVER_URL ?? "http://localhost:8353";
 const PAGES: Record<string, { path: string; ids?: string[] }> = {
-  "prebuilt-components": { path: "/prebuilt-components" },
-  markdown: { path: "/markdown" },
-  "headless-ui": { path: "/headless-ui" },
-  "multimodal-attachments": { path: "/multimodal-attachments" },
   "frontend-tools": { path: "/frontend-tools" },
   "tool-based": { path: "/tool-based" },
   "tool-rendering": { path: "/tool-rendering" },
@@ -23,13 +20,11 @@ const PAGES: Record<string, { path: string; ids?: string[] }> = {
   "state-rendering": { path: "/state-rendering/shared-state-read-write", ids: ["researcher"] },
   // the doc's agent_server.ts route path
   "shared-state": { path: "/shared-state-read-write" },
-  "shared-state-rendering": { path: "/shared-state-rendering" },
   "state-streaming": { path: "/state-streaming" },
   "agent-readonly": { path: "/agent-readonly" },
   hitl: { path: "/hitl" },
   "use-interrupt": { path: "/use-interrupt" },
   "hitl-headless": { path: "/hitl-headless" },
-  "governed-actions": { path: "/governed-actions" },
   subagents: { path: "/subagents" },
   "programmatic-control": { path: "/programmatic-control" },
   "agent-config": { path: "/agent-config" },

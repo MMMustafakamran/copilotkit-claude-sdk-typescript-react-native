@@ -28,9 +28,6 @@ export const PAGES = definePages([
     id: 'prebuilt-components', name: "Prebuilt Components", videoName: 'PrebuiltComponents',
     docPath: 'prebuilt-components', route: '?page=prebuilt-components',
     ideFile: 'MyCopilotApp/pages/prebuilt-components/App.tsx', startLine: 1, endLine: 19,
-    extraTabs: [
-      { filePath: 'agent/src/pages/prebuilt-components.ts', startLine: 1, endLine: 12 },
-    ],
     prompt: "What can you do? Answer in one sentence.",
   },
   {
@@ -40,7 +37,6 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/markdown/src/ChatScreen.tsx', startLine: 1, endLine: 92 },
       { filePath: 'MyCopilotApp/pages/markdown/App.tsx', startLine: 1, endLine: 17 },
-      { filePath: 'agent/src/pages/markdown.ts', startLine: 1, endLine: 12 },
     ],
     prompt: "Give me a short markdown list of three fruits with one bold word.",
   },
@@ -51,7 +47,6 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/headless-ui/src/Suggestions.tsx', startLine: 1, endLine: 13 },
       { filePath: 'MyCopilotApp/pages/headless-ui/App.tsx', startLine: 1, endLine: 19 },
-      { filePath: 'agent/src/pages/headless-ui.ts', startLine: 1, endLine: 12 },
     ],
     prompt: "Say hello in one short sentence.",
   },
@@ -61,7 +56,6 @@ export const PAGES = definePages([
     ideFile: 'MyCopilotApp/pages/multimodal-attachments/src/ChatScreen.tsx', startLine: 1, endLine: 89,
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/multimodal-attachments/App.tsx', startLine: 1, endLine: 17 },
-      { filePath: 'agent/src/pages/multimodal-attachments.ts', startLine: 1, endLine: 12 },
     ],
     prompt: "What is in this picture?",
   },
@@ -125,7 +119,6 @@ export const PAGES = definePages([
     ideFile: 'MyCopilotApp/pages/shared-state-rendering/src/TaskBoard.tsx', startLine: 1, endLine: 59,
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/shared-state-rendering/App.tsx', startLine: 1, endLine: 24 },
-      { filePath: 'agent/src/pages/shared-state-rendering.ts', startLine: 1, endLine: 9 },
     ],
     prompt: "Add a task called \"Write the launch post\".",
   },
@@ -184,7 +177,6 @@ export const PAGES = definePages([
     extraTabs: [
       { filePath: 'MyCopilotApp/pages/governed-actions/src/GovernedActionCard.tsx', startLine: 1, endLine: 56 },
       { filePath: 'MyCopilotApp/pages/governed-actions/src/Governed.tsx', startLine: 1, endLine: 7 },
-      { filePath: 'agent/src/pages/governed-actions.ts', startLine: 1, endLine: 49 },
     ],
     prompt: "Send an email to alex@example.com saying the launch moved to Friday. Ask for my approval first.",
   },

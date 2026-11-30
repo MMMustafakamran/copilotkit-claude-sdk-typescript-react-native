@@ -1,23 +1,15 @@
-// ADDED: the chat pages' agent routes (no React Native chat page shows an agent: each one is the
+// ADDED: the Programmatic Control page's agent route (the page shows no agent: it is the
 // quickstart's ClaudeAgentAdapter), one POST route per page, with the quickstart agent-server.ts's SSE
 // handler. Mounted by rn-server.ts.
 import express from "express";
 import { randomUUID } from "node:crypto";
 import { EventType, type RunAgentInput } from "@ag-ui/core";
 import { EventEncoder } from "@ag-ui/encoder";
-import { agent as prebuiltComponents } from "./pages/prebuilt-components.js";
-import { agent as markdown } from "./pages/markdown.js";
-import { agent as headlessUi } from "./pages/headless-ui.js";
-import { agent as multimodalAttachments } from "./pages/multimodal-attachments.js";
 import { agent as programmaticControl } from "./pages/programmatic-control.js";
 
 export function mountChat(app: express.Express) {
 
 const agents = {
-  "prebuilt-components": prebuiltComponents,
-  markdown,
-  "headless-ui": headlessUi,
-  "multimodal-attachments": multimodalAttachments,
   "programmatic-control": programmaticControl,
 };
 
