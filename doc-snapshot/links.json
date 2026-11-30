@@ -1,0 +1,140 @@
+{
+ "root": "react-native/claude-sdk-typescript",
+ "savedAt": "2026-11-30",
+ "pages": {
+  "/react-native/claude-sdk-typescript": [
+   "/react-native/claude-sdk-typescript/backend/copilot-runtime",
+   "/react-native/claude-sdk-typescript/build-with-agents",
+   "/react-native/claude-sdk-typescript/cli",
+   "/react-native/claude-sdk-typescript/inspector"
+  ],
+  "/react-native/claude-sdk-typescript/generative-ui": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/generative-ui/state-rendering",
+   "/react-native/claude-sdk-typescript/generative-ui/tool-based",
+   "/react-native/claude-sdk-typescript/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-typescript/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-typescript/webmcp": [
+   "/react-native/claude-sdk-typescript/frontend-tools"
+  ],
+  "/react-native/claude-sdk-typescript/frontend-tools": [
+   "/react-native/claude-sdk-typescript/generative-ui/tool-based",
+   "/react-native/claude-sdk-typescript/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-typescript/human-in-the-loop",
+   "/react-native/claude-sdk-typescript/quickstart"
+  ],
+  "/react-native/claude-sdk-typescript/multi-agent/subagents": [
+   "/react-native/claude-sdk-typescript/shared-state",
+   "/react-native/claude-sdk-typescript/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-typescript/build-with-agents": [],
+  "/react-native/claude-sdk-typescript/telemetry": [],
+  "/react-native/claude-sdk-typescript/community-frameworks": [],
+  "/react-native/claude-sdk-typescript/custom-look-and-feel/markdown": [
+   "/react-native/claude-sdk-typescript/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-typescript/quickstart"
+  ],
+  "/react-native/claude-sdk-typescript/prebuilt-components": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/human-in-the-loop/useInterrupt",
+   "/react-native/claude-sdk-typescript/multimodal-attachments",
+   "/react-native/claude-sdk-typescript/quickstart"
+  ],
+  "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/markdown",
+   "/react-native/claude-sdk-typescript/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-typescript/human-in-the-loop/headless",
+   "/react-native/claude-sdk-typescript/prebuilt-components",
+   "/react-native/claude-sdk-typescript/programmatic-control",
+   "/react-native/claude-sdk-typescript/quickstart"
+  ],
+  "/react-native/claude-sdk-typescript/multimodal-attachments": [],
+  "/react-native/claude-sdk-typescript/generative-ui/state-rendering": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/shared-state",
+   "/react-native/claude-sdk-typescript/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-typescript/shared-state/streaming": [
+   "/react-native/claude-sdk-typescript/shared-state"
+  ],
+  "/react-native/claude-sdk-typescript/shared-state/rendering-in-app": [
+   "/react-native/claude-sdk-typescript/shared-state",
+   "/react-native/claude-sdk-typescript/shared-state/agent-readonly",
+   "/react-native/claude-sdk-typescript/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-typescript/generative-ui/tool-rendering": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/frontend-tools"
+  ],
+  "/react-native/claude-sdk-typescript/generative-ui/tool-based": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/generative-ui/tool-rendering",
+   "/react-native/claude-sdk-typescript/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-typescript/shared-state": [
+   "/react-native/claude-sdk-typescript/programmatic-control",
+   "/react-native/claude-sdk-typescript/shared-state/agent-readonly",
+   "/react-native/claude-sdk-typescript/shared-state/rendering-in-app",
+   "/react-native/claude-sdk-typescript/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-typescript/human-in-the-loop": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/human-in-the-loop/headless",
+   "/react-native/claude-sdk-typescript/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/claude-sdk-typescript/shared-state/agent-readonly": [
+   "/react-native/claude-sdk-typescript/shared-state",
+   "/react-native/claude-sdk-typescript/shared-state/streaming"
+  ],
+  "/react-native/claude-sdk-typescript/inspector": [
+   "/react-native/claude-sdk-typescript/AG-UI-Streams",
+   "/react-native/claude-sdk-typescript/agent-config",
+   "/react-native/claude-sdk-typescript/agentic-protocols/ag-ui",
+   "/react-native/claude-sdk-typescript/backend/copilot-runtime",
+   "/react-native/claude-sdk-typescript/backend/runtime-endpoints",
+   "/react-native/claude-sdk-typescript/frontend-tools",
+   "/react-native/claude-sdk-typescript/intelligence/overview",
+   "/react-native/claude-sdk-typescript/intelligence/quickstart",
+   "/react-native/claude-sdk-typescript/learning",
+   "/react-native/claude-sdk-typescript/quickstart",
+   "/react-native/claude-sdk-typescript/shared-state",
+   "/react-native/claude-sdk-typescript/shared-state/agent-readonly",
+   "/react-native/claude-sdk-typescript/troubleshooting/debug-mode",
+   "/react-native/claude-sdk-typescript/vs-code-extension"
+  ],
+  "/react-native/claude-sdk-typescript/human-in-the-loop/headless": [
+   "/react-native/claude-sdk-typescript/human-in-the-loop",
+   "/react-native/claude-sdk-typescript/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/claude-sdk-typescript/human-in-the-loop/useInterrupt": [
+   "/react-native/claude-sdk-typescript/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-typescript/human-in-the-loop/governed-actions": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/frontend-tools",
+   "/react-native/claude-sdk-typescript/human-in-the-loop",
+   "/react-native/claude-sdk-typescript/human-in-the-loop/useInterrupt"
+  ],
+  "/react-native/claude-sdk-typescript/vs-code-extension": [
+   "/react-native/claude-sdk-typescript/troubleshooting/event-inspector"
+  ],
+  "/react-native/claude-sdk-typescript/runtime-server-adapter": [
+   "/react-native/claude-sdk-typescript/intelligence/quickstart"
+  ],
+  "/react-native/claude-sdk-typescript/quickstart": [
+   "/react-native/claude-sdk-typescript/backend/copilot-runtime",
+   "/react-native/claude-sdk-typescript/build-with-agents",
+   "/react-native/claude-sdk-typescript/cli",
+   "/react-native/claude-sdk-typescript/inspector"
+  ],
+  "/react-native/claude-sdk-typescript/programmatic-control": [
+   "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
+   "/react-native/claude-sdk-typescript/frontend-tools",
+   "/react-native/claude-sdk-typescript/human-in-the-loop"
+  ],
+  "/react-native/claude-sdk-typescript/agent-config": [
+   "/react-native/claude-sdk-typescript/shared-state"
+  ]
+ }
+}
