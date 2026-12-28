@@ -2,6 +2,16 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-24
+
+- (root): LOW prose (+1 / -1)
+- shared-state/streaming: LOW prose (+2 / -2)
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- human-in-the-loop/governed-actions: LOW prose (+1 / -1)
+- webmcp: page removed (HTTP 404), snapshot deleted
+- inspector: page removed (HTTP 404), snapshot deleted
+- sidebar: added none; removed /react-native/claude-sdk-typescript/webmcp, /react-native/claude-sdk-typescript/inspector
+
 ## 2026-11-30
 
 - prebuilt-components: NEW new (+191 / -0)

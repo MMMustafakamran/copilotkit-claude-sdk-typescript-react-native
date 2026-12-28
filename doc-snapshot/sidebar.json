@@ -1,6 +1,6 @@
 {
  "root": "react-native/claude-sdk-typescript",
- "savedAt": "2026-11-30",
+ "savedAt": "2026-12-24",
  "pages": [
   {
    "url": "/react-native/claude-sdk-typescript",
@@ -28,11 +28,6 @@
    "group": "Generative UI"
   },
   {
-   "url": "/react-native/claude-sdk-typescript/webmcp",
-   "name": "WebMCP",
-   "group": "Interactivity > Human-in-the-loop"
-  },
-  {
    "url": "/react-native/claude-sdk-typescript/multi-agent/subagents",
    "name": "Sub-agents",
    "group": "Agent capabilities"
@@ -53,11 +48,6 @@
    "group": "Basics > Chat"
   },
   {
-   "url": "/react-native/claude-sdk-typescript/multimodal-attachments",
-   "name": "Multimodal Attachments",
-   "group": "Basics > Custom Look and Feel"
-  },
-  {
    "url": "/react-native/claude-sdk-typescript/custom-look-and-feel/markdown",
    "name": "Markdown Rendering",
    "group": "Basics > Custom Look and Feel"
@@ -66,6 +56,26 @@
    "url": "/react-native/claude-sdk-typescript/custom-look-and-feel/headless-ui",
    "name": "Headless UI",
    "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/claude-sdk-typescript/multimodal-attachments",
+   "name": "Multimodal Attachments",
+   "group": "Basics > Custom Look and Feel"
+  },
+  {
+   "url": "/react-native/claude-sdk-typescript/generative-ui/tool-based",
+   "name": "Components as Tools",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/claude-sdk-typescript/generative-ui/tool-rendering",
+   "name": "Tool Call Rendering",
+   "group": "Generative UI > Controlled"
+  },
+  {
+   "url": "/react-native/claude-sdk-typescript/generative-ui/state-rendering",
+   "name": "State Rendering",
+   "group": "Generative UI > Controlled"
   },
   {
    "url": "/react-native/claude-sdk-typescript/shared-state",
@@ -88,21 +98,6 @@
    "group": "Interactivity > Shared state"
   },
   {
-   "url": "/react-native/claude-sdk-typescript/generative-ui/tool-based",
-   "name": "Components as Tools",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/claude-sdk-typescript/generative-ui/tool-rendering",
-   "name": "Tool Call Rendering",
-   "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/react-native/claude-sdk-typescript/generative-ui/state-rendering",
-   "name": "State Rendering",
-   "group": "Generative UI > Controlled"
-  },
-  {
    "url": "/react-native/claude-sdk-typescript/human-in-the-loop",
    "name": "HITL Overview",
    "group": "Interactivity > Human-in-the-loop"
@@ -121,11 +116,6 @@
    "url": "/react-native/claude-sdk-typescript/human-in-the-loop/governed-actions",
    "name": "Governed Action Approval UI",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/react-native/claude-sdk-typescript/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/react-native/claude-sdk-typescript/vs-code-extension",

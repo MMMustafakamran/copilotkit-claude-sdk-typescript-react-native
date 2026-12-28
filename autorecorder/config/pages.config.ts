@@ -200,14 +200,4 @@ export const PAGES = definePages([
     ],
     prompt: "Run agent (the page button sends the doc message)",
   },
-  {
-    id: 'agent-config', name: "Agent Config", videoName: 'AgentConfig',
-    docPath: 'agent-config', route: '?page=agent-config',
-    ideFile: 'agent/src/pages/agent-config.ts', startLine: 1, endLine: 110,
-    extraTabs: [
-      { filePath: 'MyCopilotApp/pages/agent-config/src/AgentConfigPanel.tsx', startLine: 1, endLine: 39 },
-      { filePath: 'MyCopilotApp/pages/agent-config/App.tsx', startLine: 1, endLine: 19 },
-    ],
-    prompt: "Explain what an API is.",
-  },
 ]);

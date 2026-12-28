@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/claude-sdk-typescript, found by following each page verbatim in this harness (Android emulator; iOS not tested). Statuses are not probe-confirmed yet (`"probed": false` in `assignment.json`).
 
-Stack: `@copilotkit/react-native` 1.90.2 (declared ^1.90.2), `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` 7.29.13 (pinned) · agent (`agent/package-lock.json`): `@ag-ui/claude-agent-sdk` 0.0.9, `@anthropic-ai/claude-agent-sdk` 0.3.306, `@anthropic-ai/sdk` 1.11.0, `@ag-ui/core` / `@ag-ui/encoder` 1.0.5, express 5.3.0, tsx 4.23.15 · model `claude-haiku-5-5` while building (the doc's `claude-opus-4-8`) · Node 26.7.0, npm 12 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30.
+Stack: `@copilotkit/react-native` 1.93.2 (declared ^1.93.2), `@copilotkit/runtime` 1.93.2, `@ag-ui/client` 1.0.8, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.3, `@babel/core` 7.29.13 (pinned) · agent (`agent/package-lock.json`): `@ag-ui/claude-agent-sdk` 0.0.11, `@anthropic-ai/claude-agent-sdk` 0.3.350, `@anthropic-ai/sdk` 1.11.0, `@ag-ui/core` / `@ag-ui/encoder` 1.0.8, express 5.3.0, tsx 4.23.15 · model `claude-haiku-5-5` while building (the doc's `claude-opus-4-8`) · Node 26.7.0, npm 12 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30.
 
 ### [Quickstart](https://docs.copilotkit.ai/react-native/claude-sdk-typescript)
 
@@ -14,7 +14,7 @@ Stack: `@copilotkit/react-native` 1.90.2 (declared ^1.90.2), `@copilotkit/runtim
 - **Confirmed by harness:** every guide page with agent code runs on `HttpAgent` in an `ADDED:` runtime (`MyCopilotApp/runtime/pages-server.ts`) pointing at `agent/src/rn-server.ts`; the web TypeScript quickstart's `agent-server.ts` is kept in `agent/src/` (verbatim except the model).
 
 **Minor notes**
-- #21 The web TypeScript quickstart's install line (the only place the Claude agent packages are installed) fails: `npm install @anthropic-ai/claude-agent-sdk@^0.2.58 ... @ag-ui/claude-agent-sdk` → `ERESOLVE` (`@ag-ui/claude-agent-sdk` 0.0.9 peers `@anthropic-ai/claude-agent-sdk` 0.3.306 exactly). The harness installs 0.3.306.
+- #21 The web TypeScript quickstart's install line (the only place the Claude agent packages are installed) fails: `npm install @anthropic-ai/claude-agent-sdk@^0.2.58 ... @ag-ui/claude-agent-sdk` → `ERESOLVE` (`@ag-ui/claude-agent-sdk` 0.0.11 peers `@anthropic-ai/claude-agent-sdk` 0.3.350 exactly). The harness installs 0.3.350.
 
 ### [Prebuilt Components](https://docs.copilotkit.ai/react-native/claude-sdk-typescript/prebuilt-components)
 
@@ -93,17 +93,3 @@ Stack: `@copilotkit/react-native` 1.90.2 (declared ^1.90.2), `@copilotkit/runtim
 - **Doc:** "On the frontend, the delegation log is a reactive render of the `delegations` slot."
 - **Result:** nothing to run and nothing to render; the reader has to write both sides.
 - **Confirmed by harness:** a hand-written sub-agent call + `delegations` write (`agent/src/pages/subagents.ts`) and a hand-written `DelegationLog` (`MyCopilotApp/pages/subagents/App.tsx`).
-
-### [Agent Config](https://docs.copilotkit.ai/react-native/claude-sdk-typescript/agent-config)
-
-**Dev blockers**
-
-**#20 No React Native frontend, and three possible config channels.** The page has the TypeScript prompt builder only; there is no React Native code to set the config, and it names shared state, `useAgentContext` and `forwardedProps` as the way in.
-- **Doc:** "The Claude Agent SDK demo reads configuration from shared state and folds it into the system prompt." vs "Most agents read the config from the context that the UI publishes with `useAgentContext`."
-- **Result:** the reader has to guess the frontend and how the backend reads it.
-- **Confirmed by harness:** a hand-written `AgentConfigPanel` + `latestValidConfig` (reads `useAgentContext`).
-
-### [WebMCP](https://docs.copilotkit.ai/react-native/claude-sdk-typescript/webmcp)
-
-**Build-only**
-- #15 The snippet calls `searchOrders(status)`, never defined (TS2304). The page itself says WebMCP registration is a no-op on React Native.

@@ -4,16 +4,16 @@
  "repo": "copilotkit-claude-sdk-typescript-react-native",
  "docBase": "https://docs.copilotkit.ai/react-native/claude-sdk-typescript/",
  "versions": {
-  "@copilotkit/react-native": "1.90.2",
-  "@copilotkit/runtime": "1.90.2",
-  "@ag-ui/client": "1.0.5",
+  "@copilotkit/react-native": "1.93.2",
+  "@copilotkit/runtime": "1.93.2",
+  "@ag-ui/client": "1.0.8",
   "react-native": "0.88.1",
   "react": "19.3.0",
   "expo": "58.0.26",
   "@babel/core": "7.29.13",
-  "react-native-worklets": "0.14.0",
-  "@ag-ui/claude-agent-sdk": "0.0.9",
-  "@anthropic-ai/claude-agent-sdk": "0.3.306",
+  "react-native-worklets": "0.14.3",
+  "@ag-ui/claude-agent-sdk": "0.0.11",
+  "@anthropic-ai/claude-agent-sdk": "0.3.350",
   "@anthropic-ai/sdk": "1.11"
  },
  "testedContext": {
@@ -322,24 +322,6 @@
    "probed": false
   },
   {
-   "id": "webmcp",
-   "label": "WebMCP",
-   "kind": "guide",
-   "group": "Interactivity",
-   "child": false,
-   "docPath": "webmcp",
-   "reachable": "sidebar",
-   "status": "N/A",
-   "findings": [
-    15
-   ],
-   "notes": [
-    "Note: the page says WebMCP registration is a no-op on React Native (no document.modelContext)."
-   ],
-   "links": [],
-   "probed": false
-  },
-  {
    "id": "subagents",
    "label": "Sub-agents",
    "kind": "guide",
@@ -380,31 +362,15 @@
    "group": "Agent capabilities",
    "child": false,
    "docPath": "agent-config",
-   "reachable": "in-content",
+   "reachable": "none",
    "status": "❌",
-   "findings": [
-    20
-   ],
+   "findings": [],
    "notes": [
     "Issue: no React Native frontend; three possible config channels named.",
-    "Linked from Inspector."
+    "Drift 2026-12-24: its only link was on the Inspector page, now removed: reachable none, dropped from recording; harness code kept."
    ],
    "links": [],
    "probed": false
-  },
-  {
-   "id": "inspector",
-   "label": "Inspector",
-   "kind": "guide",
-   "group": "Debugging",
-   "child": false,
-   "docPath": "inspector",
-   "reachable": "sidebar",
-   "status": "N/A",
-   "findings": [],
-   "notes": [],
-   "links": [],
-   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
   },
   {
    "id": "vs-code-extension",
