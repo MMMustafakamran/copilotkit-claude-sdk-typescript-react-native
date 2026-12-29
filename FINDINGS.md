@@ -61,12 +61,6 @@ Stack: `@copilotkit/react-native` 1.93.2 (declared ^1.93.2), `@copilotkit/runtim
 
 ### [HITL Overview](https://docs.copilotkit.ai/react-native/claude-sdk-typescript/human-in-the-loop)
 
-**Dev blockers**
-
-**#10 Tapping a time slot never completes the meeting.** The page's `useMeetingApproval` card should send the picked slot back and the agent should confirm it.
-- **Doc:** "Ask the agent to book a meeting with Alex about the launch. The card appears in the chat. Tap a slot, and the agent confirms the time you picked."
-- **Result:** the card "Pick a time for ..." with "Tue 9 AM" / "Wed 2 PM" / "None of these work" appears, but tapping a slot sends nothing back to the agent: no `Done:` line and no confirmation. The cause is in the page's React Native sample, not the agent (approximate status, to be confirmed by probe).
-
 **Minor notes**
 - #23 The "Model approvals as async frontend tools" step shows a web snippet (`page.tsx - useHumanInTheLoop`, `agentId: "hitl-in-chat"`, `name: "book_call"`, `<TimePickerCard>` never shown) next to the React Native `schedule_meeting` hook; the harness runs the React Native hook.
 
