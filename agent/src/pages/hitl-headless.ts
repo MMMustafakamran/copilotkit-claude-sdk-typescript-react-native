@@ -5,5 +5,6 @@ import type { RunAgentInput } from "@ag-ui/core";
 import { quickstartAgent, streamAdapter } from "./state-plain.harness.js";
 
 export function register(app: Express) {
-  app.post("/hitl-headless", (req, res) => streamAdapter(res, req.body as RunAgentInput, quickstartAgent()));
+  const agent = quickstartAgent(); // one adapter for the server's lifetime, as in the quickstart: it holds the pending frontend tool call between requests
+  app.post("/hitl-headless", (req, res) => streamAdapter(res, req.body as RunAgentInput, agent));
 }

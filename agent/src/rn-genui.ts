@@ -47,7 +47,8 @@ function serve(makeAgent: () => ClaudeAgentAdapter) {
 }
 
 for (const id of ["frontend-tools", "tool-based", "hitl", "use-interrupt"]) {
-  app.post(`/${id}`, serve(quickstartAgent));
+  const agent = quickstartAgent(); // one adapter per page for the server's lifetime, as in the quickstart: it holds the pending frontend tool call between requests
+  app.post(`/${id}`, serve(() => agent));
 }
 
 // tool-rendering: the page's createClaudeAgentAdapter with its get_weather tool (wiring never shown on the page)
