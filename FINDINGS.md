@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/claude-sdk-typescript, found by following each page verbatim in this harness (Android emulator; iOS not tested). Statuses are not probe-confirmed yet (`"probed": false` in `assignment.json`).
 
-Stack: `@copilotkit/react-native` 1.93.2 (declared ^1.93.2), `@copilotkit/runtime` 1.93.2, `@ag-ui/client` 1.0.8, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.3, `@babel/core` 7.29.13 (pinned) · agent (`agent/package-lock.json`): `@ag-ui/claude-agent-sdk` 0.0.11, `@anthropic-ai/claude-agent-sdk` 0.3.350, `@anthropic-ai/sdk` 1.11.0, `@ag-ui/core` / `@ag-ui/encoder` 1.0.8, express 5.3.0, tsx 4.23.15 · model `claude-haiku-5-5` while building (the doc's `claude-opus-4-8`) · Node 26.7.0, npm 12 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30.
+Stack: `@copilotkit/react-native` 1.93.2 (declared ^1.93.2), `@copilotkit/runtime` 1.93.2, `@ag-ui/client` 1.0.9, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.3, `@babel/core` 7.29.13 (pinned) · agent (`agent/package-lock.json`): `@ag-ui/claude-agent-sdk` 0.0.11, `@anthropic-ai/claude-agent-sdk` 0.3.350, `@anthropic-ai/sdk` 1.11.0, `@ag-ui/core` / `@ag-ui/encoder` 1.0.8, express 5.3.0, tsx 4.23.15 · model `claude-haiku-5-5` while building (the doc's `claude-opus-4-8`) · Node 26.7.0, npm 12 · Android emulator API 36 (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30.
 
 ### [Quickstart](https://docs.copilotkit.ai/react-native/claude-sdk-typescript)
 
